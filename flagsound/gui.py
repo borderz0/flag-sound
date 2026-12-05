@@ -3,7 +3,12 @@ import threading
 import tkinter as tk
 from tkinter import filedialog, messagebox, simpledialog, ttk
 
-from . import flags, video
+if __package__:
+    from . import flags, video
+else:
+    import sys
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    from flagsound import flags, video
 
 
 class App(tk.Tk):

@@ -42,9 +42,13 @@ pip install .
 
 ### The app (no typing)
 
+Double-click **`start.pyw`** in the folder you downloaded. If anything is missing, it tells you what to install. If you ran `pip install .`, this also works:
+
 ```bash
 flagsound-gui
 ```
+
+The other `.py` files are the parts the app is made of, so opening them on their own does nothing.
 
 <img src="docs/gui.png" alt="The Flag Sound window: search box, flag list, chosen flags, mode, title and watermark options" width="420">
 
